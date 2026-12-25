@@ -21,5 +21,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=shizuki-mio&show_icons=true&hide_title=true&hide_border=true&bg_color=14161d&title_color=7F93CA&icon_color=7F93CA&text_color=c9d1d9&rank_icon=github" height="150" alt="stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shizuki-mio&layout=compact&hide_border=true&bg_color=14161d&title_color=7F93CA&text_color=c9d1d9&langs_count=6" height="150" alt="top langs" />
 </p>
-
-> 其他风格预览：[极简](variants/minimal.md) · [Hero 卡片](variants/hero.md) · [数据统计](variants/stats.md) · [终端风](variants/terminal.md) · [终端风·Nyarch](variants/terminal-nyarch.md)

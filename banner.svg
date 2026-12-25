@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="技术宅拯救世界！">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'MihoyoBanner';
+        src: url(data:font/woff2;base64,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) format('woff2');
+        font-weight: normal; font-style: normal;
+      }
+      .t { font-family: 'MihoyoBanner', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; font-size: 52px; font-weight: normal; }
+    </style>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a1b26"/>
+      <stop offset="0.5" stop-color="#2a2f4a"/>
+      <stop offset="1" stop-color="#1a1b26"/>
+    </linearGradient>
+    <path id="wave" d="M0 120 C 200 90, 400 150, 600 120 S 1000 90, 1200 120 L1200 160 L0 160 Z" fill="#7F93CA" opacity="0.35"/>
+  </defs>
+  <rect width="1200" height="160" fill="url(#g)"/>
+  <use href="#wave"/>
+  <path d="M0 140 C 250 120, 450 165, 700 135 S 1050 120, 1200 145 L1200 160 L0 160 Z" fill="#7F93CA" opacity="0.2"/>
+  <text x="600" y="86" text-anchor="middle" class="t" fill="#e6e9f5">技术宅拯救世界！</text>
+</svg>

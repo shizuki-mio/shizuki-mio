@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="terminal-banner.svg" width="100%" alt="shizuki-mio @ github" />
+  <img src="https://cdn.jsdelivr.net/gh/shizuki-mio/shizuki-mio@main/terminal-banner.svg" width="100%" alt="shizuki-mio @ github" />
 </div>
 
 <div align="center">

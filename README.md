@@ -4,6 +4,8 @@
 
 </div>
 
+> 主页风格预览：[极简](variants/minimal.md) · [Hero 卡片](variants/hero.md) · [数据统计](variants/stats.md) · [终端风](variants/terminal.md)
+
 ---
 
 ## 项目

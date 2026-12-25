@@ -2,11 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=Shizuki%20Mio&fontSize=44&fontAlignY=42&animation=fadeIn" width="100%" alt="banner" />
 
-**本地优先的小工具与 DSH 插件。**
-
-<a href="https://github.com/shizuki-mio"><img src="https://img.shields.io/github/followers/shizuki-mio?color=7F93CA&labelColor=1a1b26&style=flat-square" alt="followers" /></a>
-<a href="https://github.com/shizuki-mio?tab=repositories"><img src="https://img.shields.io/badge/repos-4-7F93CA?labelColor=1a1b26&style=flat-square" alt="repos" /></a>
-
 </div>
 
 ---

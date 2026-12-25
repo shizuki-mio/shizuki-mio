@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=Shizuki%20Mio&fontSize=44&fontAlignY=42&animation=fadeIn" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=%E6%8A%80%E6%9C%AF%E5%AE%85%E6%8B%AF%E6%95%91%E4%B8%96%E7%95%8C%EF%BC%81&fontSize=48&fontAlignY=42&animation=fadeIn" width="100%" alt="banner" />
 
 </div>
 
